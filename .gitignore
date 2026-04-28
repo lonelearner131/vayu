@@ -1,0 +1,29 @@
+# Secrets and Environment Variables
+.env
+gcp-credentials.json
+firebase_key.json
+serviceAccountKey.json
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+backend/venv/
+backend/env/
+backend/.venv/
+.pytest_cache/
+
+# Flutter/Dart (catch-all for root level if any)
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+*.log
